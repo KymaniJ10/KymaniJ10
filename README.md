@@ -1,7 +1,8 @@
-- 👋 Hi, I’m @KymaniJ10
-- 👀 I’m interested in Maths, Physics and Computer Science
-- 🌱 I’m currently learning A-levels
-- 💞️ I’m interested in C# and C++
+- 👋 Hi, I'm @KymaniJ10
+- 👀 I'm interested in Maths, Physics and Computer Science
+- 💞️ I'm interested in cloud, Linux, Docker, server administration and homelabbing
+- 🏠 I self-host my own apps and services on my own servers
+- 🤖 I enjoy building and learning how services work, and enhancing my knowledge on a variety of different subjects
 
 
 <!---
